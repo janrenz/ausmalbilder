@@ -167,6 +167,13 @@
    "sichtbarkeit": "public",
    "freigabe": "ja",
    "vonHand": true
+  },
+  "maehdrescher": {
+   "id": "uujprYETFf0",
+   "datum": "2026-12-21",
+   "sichtbarkeit": "public",
+   "freigabe": "ja",
+   "vonHand": true
   }
  }
 }

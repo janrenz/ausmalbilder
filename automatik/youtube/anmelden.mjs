@@ -15,7 +15,7 @@ const c = JSON.parse(readFileSync(datei, "utf8")).installed;
 if (!c) { console.error("Die JSON-Datei ist kein OAuth-Client vom Typ „Desktop-App“."); process.exit(2); }
 
 // „youtube“ statt nur „youtube.upload“: die Freigabe stellt Videos per videos.update auf öffentlich
-const SCOPES = ["https://www.googleapis.com/auth/youtube"];
+const SCOPES = ["https://www.googleapis.com/auth/youtube", "https://www.googleapis.com/auth/yt-analytics.readonly"];
 const pruefer = randomBytes(32).toString("base64url");
 const zustand = randomBytes(16).toString("hex");
 
@@ -28,7 +28,7 @@ const url = "https://accounts.google.com/o/oauth2/v2/auth?" + new URLSearchParam
   code_challenge: createHash("sha256").update(pruefer).digest("base64url"), code_challenge_method: "S256",
 });
 console.log("Browser öffnet sich. Falls nicht, diese Adresse öffnen:\n" + url);
-spawn("xdg-open", [url], { stdio: "ignore", detached: true }).unref();
+if (!process.env.MALKISTE_KEIN_BROWSER) spawn(process.platform === "darwin" ? "open" : "xdg-open", [url], { stdio: "ignore", detached: true }).on("error", () => {}).unref();
 
 const code = await new Promise((ok, nein) => server.on("request", (req, res) => {
   const q = new URL(req.url, ruecksprung).searchParams;
