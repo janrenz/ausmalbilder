@@ -7,6 +7,7 @@ import { existsSync, mkdirSync, rmSync, statSync, writeFileSync, copyFileSync, r
 import { join, dirname } from "node:path";
 import { themen } from "./katalog.mjs";
 import de from "./i18n/de.mjs";
+import youtubeRecht from "./i18n/youtube.mjs";
 import { saisonThemen } from "./saison.mjs";
 
 const SITE = (process.env.SITE_URL || (existsSync("CNAME") ? `https://${readFileSync("CNAME", "utf8").trim()}` : "https://janrenz.github.io/ausmalbilder")).replace(/\/$/, "");
@@ -48,6 +49,12 @@ for (const code of CODES) {
   } else {
     console.warn(`Sprache ${code} fehlt noch, wird übersprungen`);
   }
+}
+// YouTube-Audit: Absatz in den Datenschutzhinweisen und Seite „Nutzungsbedingungen“ (i18n/youtube.mjs)
+for (const L of sprachen) {
+  const r = youtubeRecht[L.code];
+  if (!r) throw new Error(`i18n/youtube.mjs: Sprache ${L.code} fehlt`);
+  L.seiten = { ...L.seiten, datenschutz: { ...L.seiten.datenschutz, html: `${L.seiten.datenschutz.html}\n${r.ds}` }, nutzung: r.nb };
 }
 const prefix = (L) => (L.code === "de" ? "" : `${L.code}/`);
 // Pfade relativ zur Site-Wurzel, immer mit abschließendem Schrägstrich
@@ -232,7 +239,7 @@ ${inhalt}
 </main>
 <footer class="fuss">
   <p class="fusskopf"><a class="fusslogo" href="${url(pfadStart(L))}" aria-label="${NAME}">${LOGO.replaceAll("logo-m", "fuss-m")}</a> <span>${esc(u.fussText)}</span></p>
-  <nav aria-label="${esc(u.rechtliches)}">${["ueber", "impressum", "datenschutz"].map((k) => `<a href="${url(pfadSeite(L, k))}">${esc(L.seiten[k].nav)}</a>`).join(" · ")}</nav>
+  <nav aria-label="${esc(u.rechtliches)}">${["ueber", "impressum", "datenschutz", "nutzung"].map((k) => `<a href="${url(pfadSeite(L, k))}">${esc(L.seiten[k].nav)}</a>`).join(" · ")}</nav>
   ${alternativen.length > 1 ? `<p class="sprachen">${alternativen.map(([S, p]) => `<a href="${url(p)}" hreflang="${S.code}" lang="${S.code}">${esc(S.sprachname)}</a>`).join(" · ")}</p>` : ""}
 </footer>
 </body>
@@ -443,7 +450,7 @@ ${malDialog(L, b, datei, ereignis, `${SITE}/${pfadBild(L, t, b)}`)}`,
   }
 
   // Rechtliches
-  for (const k of ["ueber", "impressum", "datenschutz"]) {
+  for (const k of ["ueber", "impressum", "datenschutz", "nutzung"]) {
     const s = L.seiten[k];
     const seitenV = (S) => pfadSeite(S, k);
     const html = fuelle(s.html, {
