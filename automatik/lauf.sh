@@ -47,6 +47,7 @@ FERTIG=0
 aufraeumen() { s=$?; rm -f "$SPERRE/pid"; rmdir "$SPERRE" 2>/dev/null || true
   [ $s -ne 0 ] && [ $FERTIG -eq 0 ] && ergebnis fehler "Lauf mit Exit $s abgebrochen"; exit $s; }
 trap aufraeumen EXIT
+trap 'trap - TERM INT; kill 0; exit 143' TERM INT   # Abbruch beendet auch den Claude-Lauf
 echo "== $(date '+%FT%T%z') Lauf startet (Schwelle $MIN, Branch $BRANCH)"
 for w in git gh jq node magick rsvg-convert claude gen-image gtimeout; do command -v $w >/dev/null || { ergebnis fehler "Werkzeug fehlt: $w"; exit 1; }; done
 gh auth status >/dev/null 2>&1 || { ergebnis fehler "gh ist nicht angemeldet"; exit 1; }
@@ -71,7 +72,8 @@ else
   anlass=$(node saison.mjs anlaesse | jq -r '.[0].slug // empty')
   if [ -n "$anlass" ]; then
     for n in $(gh pr list -R $GH --state open --json number --jq '.[].number'); do
-      if gh api "repos/$GH/contents/katalog.mjs?ref=refs/pull/$n/head" -H 'Accept: application/vnd.github.raw' | grep -qE "slug: *[\"']$anlass[\"']"; then
+      if gh api "repos/$GH/contents/katalog.mjs?ref=refs/pull/$n/head" -H 'Accept: application/vnd.github.raw' \
+        | grep -E "slug: *[\"']$anlass[\"']" >/dev/null; then # kein grep -q: bricht die Pipe ab, pipefail meldet dann Fehler
         echo "Anlass-Thema $anlass steckt schon in PR #$n, wird ausgelassen."; ohne=(--ohne-anlass)
       fi
     done
