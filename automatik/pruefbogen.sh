@@ -21,4 +21,6 @@ for f in "${dateien[@]}"; do
   magick "$f" -gravity south -crop 100%x55%+0+0 +repage -quality 85 ".pruef/detail/$s-unten.jpg"
 done
 [ ${#dateien[@]} -gt 0 ] && echo "Detailansichten: .pruef/detail/<slug>-oben.jpg und -unten.jpg"
-[ ${#dateien[@]} -gt 0 ] && magick montage "${dateien[@]}" -label '%t' -geometry 360x480+4+4 -tile 3x -pointsize 16 .pruef/bogen.jpg && echo "Kontaktbogen: .pruef/bogen.jpg"
+# ImageMagick auf dem Mac kennt keine Standardschrift für die Beschriftung
+schrift=(); [ -f /System/Library/Fonts/Supplemental/Arial.ttf ] && schrift=(-font /System/Library/Fonts/Supplemental/Arial.ttf)
+[ ${#dateien[@]} -gt 0 ] && magick montage "${schrift[@]}" "${dateien[@]}" -label '%t' -geometry 360x480+4+4 -tile 3x -pointsize 16 .pruef/bogen.jpg && echo "Kontaktbogen: .pruef/bogen.jpg"
