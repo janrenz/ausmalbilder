@@ -6,7 +6,7 @@ name="${1:?motive, korrektur oder pruefung}"
 rechte=("Read" "Glob" "Grep"); runden=40; minuten=20
 if [ "$name" != pruefung ]; then
   rechte+=("Edit" "Write" "Bash(./gen.sh)" "Bash(automatik/pruefbogen.sh:*)" "Bash(node i18n/pruefe.mjs:*)"
-    "Bash(rm src/bilder/:*)" "Bash(python3 automatik/commons.py suche:*)" "Bash(ls:*)")
+    "Bash(automatik/verwerfen.sh:*)" "Bash(python3 automatik/commons.py suche:*)" "Bash(ls:*)")
   runden=200; minuten=75
 fi
 # Nur Projekt-Einstellungen und keine MCP-Server: persönliche Rechte, Hooks und Konten bleiben draußen
