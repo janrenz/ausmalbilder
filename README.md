@@ -20,15 +20,18 @@ Die GitHub Action „YouTube“ lädt täglich ein Motiv als Short auf den Kanal
 
 ## Automatik: neue Bilder nach Nachfrage
 
-Läuft täglich als **Claude-Code-Routine in der Cloud** (Ablauf: `automatik/cloud.md`), der Laptop muss nicht an sein. Die PRs prüft die GitHub Action „Prüfung“ (`automatik/pruefe-pr.sh`) und merged sie bei grünem Ergebnis automatisch, sofern sie nur Inhalte ändern. Umgebung der Routine: Setup installiert ImageMagick, rsvg und google-genai; Variablen `GOOGLE_SA_KEY_JSON`, `GOOGLE_CLOUD_PROJECT`, `GOOGLE_CLOUD_LOCATION`, `GENAI_IMAGE_MODEL`, `UMAMI_URL`, `UMAMI_USER`, `UMAMI_PASSWORD`; Netzwerk „Custom“ mit der Umami-Domain.
+Läuft seit Dezember 2026 auf dem **Mac**: Ein launchd-Zeitplan startet Mo, Mi und Fr um 07:00 `automatik/lauf.sh`. Einrichten oder aktualisieren: `automatik/launchd/einrichten.sh`. Nötig sind bash 5, node, ImageMagick, rsvg-convert, jq, gh, coreutils (`gtimeout`), `gen-image` im PATH, eine gültige Claude-Anmeldung und `~/.config/malkiste/umami.env`.
 
-Reserve auf dem Laptop (gleiche Schritte):
+Die PRs prüft die GitHub Action „Prüfung“ (`automatik/pruefe-pr.sh`). Sie liegen auf `motive/…`-Zweigen und **warten auf Freigabe**. Mit `automatik/lauf.sh --automerge` (Zweig `auto/…`) merged GitHub sie bei grüner Prüfung selbst.
 
-Ein systemd-User-Timer (`automatik/systemd/`, verlinkt nach `~/.config/systemd/user/`) startet täglich `automatik/lauf.sh`:
+Frühere Wege, derzeit nicht aktiv: Claude-Code-Routine in der Cloud (`automatik/cloud.md`), systemd-Timer unter Linux (`automatik/systemd/`).
+
+Ablauf:
 
 1. `automatik/vorbereiten.sh` mit `automatik/statistik.mjs` fragt Umami nach Downloads/Drucken seit dem letzten Lauf. Unter 50 passiert nichts – außer die Jahreszeit auf der Startseite muss wechseln (dann nur neu bauen) oder ein Anlass aus `saison.mjs` steht in den nächsten 3 Wochen an und sein Thema fehlt (dann legt Claude es an).
 2. `claude -p` arbeitet `automatik/auftrag.md` ab: höchstens 5 neue Motive in den gefragtesten Themen, Bilder erzeugen und prüfen, alle Sprachen ergänzen.
-3. Das Skript prüft (keine entfernten Bilder, Übersetzungen vollständig, keine Farbe), baut und öffnet einen Pull Request mit Vorschau. Live erst nach dem Merge.
+3. `automatik/qs-lauf.sh` lässt jedes neue Bild von einem frischen Claude prüfen (`automatik/qs.md`), höchstens drei Runden; was dann nicht besteht, fliegt raus.
+4. Das Skript prüft (keine entfernten Bilder, Übersetzungen vollständig, keine Farbe), baut und öffnet einen Pull Request mit Vorschau. Live erst nach dem Merge.
 
-Läuft in einem eigenen Worktree (`~/.local/share/malkiste/automatik-worktree`), solange ein `auto/`-PR offen ist, wird übersprungen.
-Logs: `~/.local/state/malkiste/logs/`. Von Hand: `automatik/lauf.sh --min 10`. Status: `systemctl --user list-timers malkiste-automatik.timer`.
+Läuft in einem eigenen Worktree (`~/.local/share/malkiste/automatik-worktree`), solange ein PR der Automatik offen ist, wird übersprungen. Steckt ein Anlass-Thema schon in einem anderen offenen PR, wird es ausgelassen.
+Ergebnis des letzten Laufs: `~/.local/state/malkiste/ergebnis.json`, Protokolle in `logs/` daneben. Von Hand: `automatik/lauf.sh --probe` (ohne Push). Status: `launchctl print gui/$(id -u)/eu.malkiste.motive`.
