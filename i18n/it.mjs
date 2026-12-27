@@ -391,6 +391,11 @@ export default {
     "zwinger-dresden": { titel: "Zwinger di Dresda", alt: "La barocca Porta della Corona dello Zwinger di Dresda con una corona sulla cupola, davanti il fossato con un ponte di pietra", pfad: "zwinger-dresda" },
     "suesses-oder-saures": { titel: "Dolcetto o scherzetto alla porta", alt: "Due bambini travestiti da fantasma e da zucca aspettano con i secchielli davanti a una porta, una signora porge una ciotola di caramelle, sul gradino una zucca intagliata", pfad: "dolcetto-o-scherzetto" },
     "mandala-schmetterling": { titel: "Mandala con farfalla", alt: "Mandala rotondo con una grande farfalla al centro, circondata da fiori, cuori e spirali", pfad: "mandala-farfalla" },
+    "einhorn-reiterin": { titel: "Bambina in groppa a un unicorno", alt: "Una bambina allegra cavalca un unicorno su un prato con fiori e funghi, in alto nuvole e un arcobaleno", pfad: "bambina-unicorno" },
+    "pferd-fohlen-schnee": { titel: "Cavalla e puledro nella neve", alt: "Una cavalla con la coperta invernale e il suo puledro stanno in un prato innevato vicino a uno steccato di legno, dietro abeti innevati e fiocchi che cadono", pfad: "cavalla-puledro-neve" },
+    "pferdeschlitten": { titel: "Slitta trainata dal cavallo nel bosco innevato", alt: "Un cavallo con i campanellini sui finimenti tira una slitta, dentro due bambini ben imbacuccati sotto una coperta salutano, tutto intorno abeti innevati", pfad: "slitta-cavallo" },
+    "schneepflug": { titel: "Spazzaneve che pulisce la strada", alt: "Uno spazzaneve con il conducente, una grande lama e un lampeggiante sul tetto spinge via la neve da una strada di paese, dietro case e abeti innevati", pfad: "spazzaneve" },
+    "iglu": { titel: "Bambini che costruiscono un igloo", alt: "Due bambini vestiti da inverno costruiscono un igloo con blocchi di neve, uno mette un blocco in cima, l'altro è inginocchiato vicino all'entrata, davanti una pala piantata nella neve", pfad: "costruire-igloo" },
     "einhorn-regenbogen": {
       "titel": "Unicorno con l'arcobaleno",
       "alt": "Unicorno su un prato fiorito con arcobaleno e nuvole sorridenti",
