@@ -188,6 +188,20 @@
    "sichtbarkeit": "public",
    "freigabe": "ja",
    "vonHand": true
+  },
+  "katze-paisley": {
+   "id": "hzuIIAs-CSQ",
+   "datum": "2026-12-27",
+   "sichtbarkeit": "public",
+   "freigabe": "ja",
+   "vonHand": true
+  },
+  "katze-blumenranken": {
+   "id": "rwVrV2szHEM",
+   "datum": "2026-12-29",
+   "sichtbarkeit": "public",
+   "freigabe": "ja",
+   "vonHand": true
   }
  }
 }
