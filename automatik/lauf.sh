@@ -47,7 +47,7 @@ FERTIG=0
 aufraeumen() { s=$?; rm -f "$SPERRE/pid"; rmdir "$SPERRE" 2>/dev/null || true
   [ $s -ne 0 ] && [ $FERTIG -eq 0 ] && ergebnis fehler "Lauf mit Exit $s abgebrochen"; exit $s; }
 trap aufraeumen EXIT
-trap 'trap - TERM INT; kill 0; exit 143' TERM INT   # Abbruch beendet auch den Claude-Lauf
+trap 'exit 143' TERM INT
 echo "== $(date '+%FT%T%z') Lauf startet (Schwelle $MIN, Branch $BRANCH)"
 for w in git gh jq node magick rsvg-convert claude gen-image gtimeout; do command -v $w >/dev/null || { ergebnis fehler "Werkzeug fehlt: $w"; exit 1; }; done
 gh auth status >/dev/null 2>&1 || { ergebnis fehler "gh ist nicht angemeldet"; exit 1; }
