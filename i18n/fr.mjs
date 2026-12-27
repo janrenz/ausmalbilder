@@ -207,6 +207,7 @@ export default {
       "intro": "Sapin, père Noël et bonhomme de neige : des coloriages de Noël pour le temps de l'Avent.",
       "pfad": "noel"
     },
+    "silvester": { name: "Nouvel An", titel: "Coloriages du Nouvel An à imprimer", pfad: "nouvel-an", intro: "Feu d'artifice, porte-bonheur et une horloge juste avant minuit : des coloriages pour patienter jusqu'à la nouvelle année. Le cochon porte-bonheur et les trèfles à quatre feuilles se colorient aussi toute l'année, par exemple pour une carte de vœux faite maison." },
     "ostern": {
       "name": "Pâques",
       "titel": "Coloriages de Pâques à imprimer",
@@ -1080,6 +1081,12 @@ export default {
       "alt": "Un renne avec une écharpe entre des sapins enneigés",
       "pfad": "renne-neige"
     },
+    "feuerwerk-stadt": { titel: "Feu d'artifice sur la ville", alt: "Trois grands feux d'artifice avec des rayons et des étoiles dans le ciel, au-dessus d'une petite ville avec des maisons à pignon et une tour", pfad: "feu-artifice-ville" },
+    "wunderkerzen-familie": { titel: "Enfants avec des cierges magiques", alt: "Deux enfants en tenue d'hiver tiennent des cierges magiques loin du corps, leur mère est derrière eux, les mains sur leurs épaules", pfad: "enfants-cierges-magiques" },
+    "gluecksschwein": { titel: "Cochon porte-bonheur et trèfle", alt: "Un petit cochon souriant avec un nœud tient un grand trèfle à quatre feuilles dans la bouche, un fer à cheval à côté de lui", pfad: "cochon-porte-bonheur" },
+    "uhr-mitternacht": { titel: "Horloge juste avant minuit", alt: "Une grande horloge à pendule sans chiffres indique minuit moins cinq, une petite souris avec un chapeau de fête est assise à côté parmi les serpentins", pfad: "horloge-avant-minuit" },
+    "luftschlangen-konfetti": { titel: "Serpentins et confettis", alt: "Deux enfants avec des chapeaux de fête lancent des confettis en l'air et tiennent des serpentins à la main", pfad: "serpentins-confettis" },
+    "gluecksklee-topf": { titel: "Trèfles porte-bonheur en pot", alt: "Un pot de fleurs avec trois trèfles à quatre feuilles et un nœud, une coccinelle grimpe sur le pot, un fer à cheval est posé devant", pfad: "trefles-porte-bonheur" },
     "osterhase": {
       "titel": "Lapin de Pâques avec son panier",
       "alt": "Un lapin de Pâques porte un panier rempli d'œufs",

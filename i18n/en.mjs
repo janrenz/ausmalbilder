@@ -207,6 +207,7 @@ export default {
       "intro": "Christmas tree, Father Christmas and snowman: Christmas colouring pages for Advent.",
       "pfad": "christmas"
     },
+    "silvester": { name: "New Year's Eve", titel: "New Year's Eve Colouring Pages", pfad: "new-years-eve", intro: "Fireworks, lucky charms and a clock just before midnight: colouring pages to help pass the time until the New Year begins. The lucky pig and the four-leaf clovers work all year round too, for example on a homemade greetings card." },
     "ostern": {
       "name": "Easter",
       "titel": "Easter Colouring Pages",
@@ -1080,6 +1081,12 @@ export default {
       "alt": "Reindeer with a scarf among snowy fir trees",
       "pfad": "reindeer-in-the-snow"
     },
+    "feuerwerk-stadt": { titel: "Fireworks over the town", alt: "Three big fireworks with rays and stars in the sky above a small town with gabled houses and a tower", pfad: "fireworks-over-town" },
+    "wunderkerzen-familie": { titel: "Children with sparklers", alt: "Two children in winter clothes hold sparklers well away from their bodies while their mother stands behind them with her hands on their shoulders", pfad: "children-with-sparklers" },
+    "gluecksschwein": { titel: "Lucky pig with a four-leaf clover", alt: "A smiling little pig with a bow holds a big four-leaf clover in its mouth, with a horseshoe beside it", pfad: "lucky-pig-clover" },
+    "uhr-mitternacht": { titel: "Clock just before midnight", alt: "A big pendulum clock without numbers shows five to twelve, and a little mouse in a party hat sits beside it among paper streamers", pfad: "clock-before-midnight" },
+    "luftschlangen-konfetti": { titel: "Streamers and confetti", alt: "Two children in party hats throw confetti into the air and hold paper streamers", pfad: "streamers-confetti" },
+    "gluecksklee-topf": { titel: "Lucky clover in a pot", alt: "A flower pot with three four-leaf clovers and a bow, a ladybird crawling up the pot and a horseshoe lying in front", pfad: "lucky-clover-pot" },
     "osterhase": {
       "titel": "Easter Bunny with Basket",
       "alt": "Easter bunny carrying a basket full of Easter eggs",

@@ -207,6 +207,7 @@ export default {
       "intro": "Albero di Natale, Babbo Natale e pupazzo di neve: disegni di Natale da colorare per il periodo dell'Avvento.",
       "pfad": "natale"
     },
+    "silvester": { name: "Capodanno", titel: "Disegni di Capodanno da colorare", pfad: "capodanno", intro: "Fuochi d'artificio, portafortuna e un orologio poco prima di mezzanotte: disegni da colorare aspettando l'anno nuovo. Il maialino portafortuna e i quadrifogli vanno bene tutto l'anno, per esempio per un biglietto d'auguri fatto a mano." },
     "ostern": {
       "name": "Pasqua",
       "titel": "Disegni di Pasqua da colorare",
@@ -1080,6 +1081,12 @@ export default {
       "alt": "Renna con la sciarpa tra abeti innevati",
       "pfad": "renna-neve"
     },
+    "feuerwerk-stadt": { titel: "Fuochi d'artificio sulla città", alt: "Tre grandi fuochi d'artificio con raggi e stelle nel cielo sopra una piccola città con case dal tetto a punta e una torre", pfad: "fuochi-artificio-citta" },
+    "wunderkerzen-familie": { titel: "Bambini con le stelline", alt: "Due bambini vestiti da inverno tengono le stelline scintillanti lontano dal corpo, dietro di loro la mamma tiene le mani sulle loro spalle", pfad: "bambini-con-stelline" },
+    "gluecksschwein": { titel: "Maialino portafortuna con quadrifoglio", alt: "Un maialino sorridente con un fiocco tiene in bocca un grande quadrifoglio, accanto a lui un ferro di cavallo", pfad: "maialino-portafortuna" },
+    "uhr-mitternacht": { titel: "Orologio poco prima di mezzanotte", alt: "Un grande orologio a pendolo senza numeri segna cinque minuti a mezzanotte, accanto è seduto un topolino con un cappellino da festa tra le stelle filanti", pfad: "orologio-mezzanotte" },
+    "luftschlangen-konfetti": { titel: "Stelle filanti e coriandoli", alt: "Due bambini con cappellini da festa lanciano coriandoli in aria e tengono in mano stelle filanti", pfad: "stelle-filanti-coriandoli" },
+    "gluecksklee-topf": { titel: "Quadrifogli portafortuna in vaso", alt: "Un vaso con tre quadrifogli e un fiocco, una coccinella si arrampica sul vaso e davanti c'è un ferro di cavallo", pfad: "quadrifogli-in-vaso" },
     "osterhase": {
       "titel": "Coniglietto pasquale con il cestino",
       "alt": "Coniglietto pasquale che porta un cestino pieno di uova",
