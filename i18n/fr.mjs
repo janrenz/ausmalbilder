@@ -391,6 +391,11 @@ export default {
     "zwinger-dresden": { titel: "Le Zwinger de Dresde", alt: "La porte de la Couronne, baroque, du Zwinger de Dresde avec une couronne sur sa coupole, devant les douves et un pont de pierre", pfad: "zwinger-dresde" },
     "suesses-oder-saures": { titel: "Des bonbons ou un sort à la porte", alt: "Deux enfants déguisés en fantôme et en citrouille attendent avec leurs seaux devant une porte, une femme leur tend un saladier de bonbons, une citrouille sculptée sur la marche", pfad: "bonbons-ou-un-sort" },
     "mandala-schmetterling": { titel: "Mandala papillon", alt: "Mandala rond avec un grand papillon au centre, entouré de fleurs, de cœurs et de spirales", pfad: "mandala-papillon" },
+    "einhorn-reiterin": { titel: "Fillette sur une licorne", alt: "Une fillette joyeuse traverse à dos de licorne un pré plein de fleurs et de champignons, au-dessus des nuages et un arc-en-ciel", pfad: "fillette-licorne" },
+    "pferd-fohlen-schnee": { titel: "Jument et poulain dans la neige", alt: "Une jument couverte d'une couverture d'hiver et son poulain se tiennent dans un pré enneigé près d'une clôture en bois, derrière des sapins enneigés et des flocons qui tombent", pfad: "jument-poulain-neige" },
+    "pferdeschlitten": { titel: "Traîneau à cheval dans la forêt enneigée", alt: "Un cheval avec des grelots sur son harnais tire un traîneau où deux enfants bien emmitouflés sous une couverture font coucou, tout autour des sapins enneigés", pfad: "traineau-a-cheval" },
+    "schneepflug": { titel: "Chasse-neige qui dégage la route", alt: "Un chasse-neige avec son conducteur, une grande lame et un gyrophare sur le toit pousse la neige d'une rue de village, derrière des maisons et des sapins enneigés", pfad: "chasse-neige" },
+    "iglu": { titel: "Enfants qui construisent un igloo", alt: "Deux enfants en tenue d'hiver construisent un igloo en blocs de neige, l'un pose un bloc tout en haut, l'autre est agenouillé près de l'entrée, une pelle est plantée dans la neige au premier plan", pfad: "construire-un-igloo" },
     "einhorn-regenbogen": {
       "titel": "Licorne avec arc-en-ciel",
       "alt": "Licorne dans une prairie fleurie avec un arc-en-ciel et des nuages souriants",

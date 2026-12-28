@@ -391,6 +391,11 @@ export default {
     "zwinger-dresden": { titel: "Zwinger, Dresden", alt: "The baroque Crown Gate of the Dresden Zwinger with a crown on its dome, in front the moat with a stone bridge", pfad: "zwinger-dresden" },
     "suesses-oder-saures": { titel: "Trick or treat at the front door", alt: "Two children dressed as a ghost and a pumpkin stand with little buckets at a front door, a woman holds out a bowl of sweets, a carved pumpkin sits on the step", pfad: "trick-or-treat" },
     "mandala-schmetterling": { titel: "Butterfly mandala", alt: "Round mandala with a big butterfly in the middle, surrounded by flowers, hearts and swirls", pfad: "butterfly-mandala" },
+    "einhorn-reiterin": { titel: "Girl riding a unicorn", alt: "A happy girl rides a unicorn across a meadow with flowers and mushrooms, with clouds and a rainbow above", pfad: "girl-riding-unicorn" },
+    "pferd-fohlen-schnee": { titel: "Horse and foal in the snow", alt: "A mare in a winter rug and her foal stand in a snowy paddock by a wooden fence, with snowy fir trees and falling snowflakes behind them", pfad: "horse-foal-snow" },
+    "pferdeschlitten": { titel: "Horse-drawn sleigh in the winter forest", alt: "A horse with little bells on its harness pulls a sleigh, inside two children wrapped up warm under a blanket are waving, surrounded by snowy fir trees", pfad: "horse-drawn-sleigh" },
+    "schneepflug": { titel: "Snowplough clearing the road", alt: "A snowplough with a driver, a big plough blade and a flashing light on the roof pushes snow off a village street, with snowy houses and fir trees behind", pfad: "snowplough" },
+    "iglu": { titel: "Children building an igloo", alt: "Two children in winter clothes build an igloo out of snow blocks, one is placing a block on top, the other kneels by the entrance, a spade sticks out of the snow in front", pfad: "building-an-igloo" },
     "einhorn-regenbogen": {
       "titel": "Unicorn with a Rainbow",
       "alt": "Unicorn in a flower meadow with a rainbow and smiling clouds",
