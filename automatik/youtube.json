@@ -202,6 +202,13 @@
    "sichtbarkeit": "public",
    "freigabe": "ja",
    "vonHand": true
+  },
+  "feuerwerk-stadt": {
+   "id": "GQtwW_-L6bo",
+   "datum": "2026-12-31",
+   "sichtbarkeit": "public",
+   "freigabe": "ja",
+   "vonHand": true
   }
  }
 }
