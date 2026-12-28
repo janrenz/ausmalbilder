@@ -29,7 +29,7 @@ Lies `.pruef/auftrag.md` vollständig und arbeite ihn genau so ab, wie er dort s
 Hat Schritt 4 neue Bilder ergeben (neue slugs im Katalog), lass sie von einem **unabhängigen Prüf-Agenten** begutachten: Starte mit dem Agent-Tool einen neuen Agenten, gib ihm den vollständigen Inhalt von `automatik/qs.md` als Auftrag und dazu die Liste der neuen slugs mit Titel und `alt`. Er hat die Bilder nicht erzeugt und sieht sie zum ersten Mal.
 
 - Speichere seine JSON-Antwort unverändert als `.pruef/qs.json`.
-- Für jedes Bild mit `"ok": false`: `rm src/bilder/<slug>.png`, den Prompt in `katalog.mjs` um die genannten Mängel ergänzen (z. B. „every sheep has exactly one head and four legs“), `./gen.sh`, `automatik/pruefbogen.sh <slug>`, dann wieder einen **neuen** Prüf-Agenten nur für diese slugs starten und `.pruef/qs.json` mit dem Ergebnis aktualisieren.
+- Für jedes Bild mit `"ok": false`: `automatik/verwerfen.sh <slug>`, den Prompt in `katalog.mjs` um die genannten Mängel ergänzen (z. B. „every sheep has exactly one head and four legs“), `./gen.sh`, `automatik/pruefbogen.sh <slug>`, dann wieder einen **neuen** Prüf-Agenten nur für diese slugs starten und `.pruef/qs.json` mit dem Ergebnis aktualisieren.
 - Höchstens 3 Versuche je Bild insgesamt. Besteht ein Bild dann nicht, nimm es aus `katalog.mjs` und aus allen `i18n/*.mjs` heraus.
 - Schreib das Ergebnis in `.pruef/zusammenfassung.md` (Abschnitt **Prüf-Agent**: was beanstandet und wie behoben wurde).
 

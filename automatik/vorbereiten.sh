@@ -5,12 +5,13 @@
 #   nichts  – keine Nachfrage, keine neue Jahreszeit, kein fehlender Anlass
 #   bauen   – nur „Passend zur Jahreszeit“ hat gewechselt: neu bauen, kein Claude
 #   claude  – Claude arbeitet .pruef/auftrag.md ab (Bilder nach Nachfrage und/oder Anlass-Thema)
-# Aufruf: automatik/vorbereiten.sh [--min N]
+# Aufruf: automatik/vorbereiten.sh [--min N] [--ohne-anlass]
 set -euo pipefail
 cd "$(dirname "$0")/.."
-MIN="${MIN:-50}"
+MIN="${MIN:-50}"; OHNE_ANLASS=0
 while [ $# -gt 0 ]; do case "$1" in
   --min) MIN="$2"; shift 2;;
+  --ohne-anlass) OHNE_ANLASS=1; shift;;
   *) echo "unbekannte Option $1"; exit 2;;
 esac; done
 export LC_ALL=C
@@ -27,6 +28,7 @@ SAISON_NEU=$(node saison.mjs saison)
 SAISON_WECHSEL=0; [ "$SAISON_ALT" != "$SAISON_NEU" ] && SAISON_WECHSEL=1
 echo "$SAISON_WECHSEL" > .pruef/saison-wechsel
 node saison.mjs anlaesse | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const a=JSON.parse(s)[0];if(a)console.log(JSON.stringify(a))})' > .pruef/anlass.json
+[ $OHNE_ANLASS -eq 1 ] && : > .pruef/anlass.json || true
 ANLASS=$(node -e 'const t=require("fs").readFileSync(".pruef/anlass.json","utf8").trim();if(t)console.log(JSON.parse(t).slug)')
 echo "Jahreszeit: ${SAISON_ALT:-?} → $SAISON_NEU$([ $SAISON_WECHSEL -eq 1 ] && echo ' (Wechsel)' || true)${ANLASS:+ · fehlendes Anlass-Thema: $ANLASS}"
 
