@@ -208,6 +208,7 @@ export default {
       "pfad": "noel"
     },
     "silvester": { name: "Nouvel An", titel: "Coloriages du Nouvel An à imprimer", pfad: "nouvel-an", intro: "Feu d'artifice, porte-bonheur et une horloge juste avant minuit : des coloriages pour patienter jusqu'à la nouvelle année. Le cochon porte-bonheur et les trèfles à quatre feuilles se colorient aussi toute l'année, par exemple pour une carte de vœux faite maison." },
+    "fasching": { name: "Carnaval", titel: "Coloriages de Carnaval à imprimer", pfad: "carnaval", intro: "Pirate, princesse, lion ou astronaute : des coloriages de Carnaval avec des déguisements, des masques, un clown et un char de défilé. Les coloriages de déguisements se prêtent aussi au reste de l'année, pour un anniversaire ou la malle à costumes." },
     "ostern": {
       "name": "Pâques",
       "titel": "Coloriages de Pâques à imprimer",
@@ -396,6 +397,17 @@ export default {
     "pferdeschlitten": { titel: "Traîneau à cheval dans la forêt enneigée", alt: "Un cheval avec des grelots sur son harnais tire un traîneau où deux enfants bien emmitouflés sous une couverture font coucou, tout autour des sapins enneigés", pfad: "traineau-a-cheval" },
     "schneepflug": { titel: "Chasse-neige qui dégage la route", alt: "Un chasse-neige avec son conducteur, une grande lame et un gyrophare sur le toit pousse la neige d'une rue de village, derrière des maisons et des sapins enneigés", pfad: "chasse-neige" },
     "iglu": { titel: "Enfants qui construisent un igloo", alt: "Deux enfants en tenue d'hiver construisent un igloo en blocs de neige, l'un pose un bloc tout en haut, l'autre est agenouillé près de l'entrée, une pelle est plantée dans la neige au premier plan", pfad: "construire-un-igloo" },
+    "einhorn-schlittschuh": { titel: "Licorne qui fait du patin à glace", alt: "Une licorne joyeuse avec une écharpe glisse en patins sur un étang gelé, derrière elle des sapins enneigés et un arc-en-ciel", pfad: "licorne-patin-a-glace" },
+    "pferd-moehre": { titel: "Enfant qui nourrit un cheval", alt: "Une fillette tend une carotte à un cheval qui passe la tête par-dessus la clôture en bois pour la croquer, à côté un seau de carottes, des fleurs dans l'herbe et un arbre", pfad: "nourrir-un-cheval" },
+    "traktor-frontlader": { titel: "Tracteur avec chargeur frontal", alt: "Un tracteur soulève une botte de foin ronde avec la fourche de son chargeur frontal pour la poser sur une pile, derrière une grange et un champ", pfad: "tracteur-chargeur-frontal" },
+    "brotdose": { titel: "Boîte à goûter avec des visages", alt: "Une boîte à goûter ouverte avec des compartiments : un sandwich souriant, deux moitiés de pomme souriantes, des bâtonnets de carotte, du raisin et une rondelle de concombre souriante, à côté une gourde", pfad: "boite-a-gouter" },
+    "schneeballschlacht": { titel: "Bataille de boules de neige", alt: "Deux enfants rieurs en bonnet et écharpe font une bataille de boules de neige : l'un s'apprête à lancer une boule, l'autre est accroupi derrière un mur de neige, devant une pile de boules de neige, derrière des sapins enneigés", pfad: "bataille-boules-de-neige" },
+    "fasching-pirat-prinzessin": { titel: "Enfants déguisés en pirate et en princesse", alt: "Un garçon déguisé en pirate avec chapeau, bandeau sur l'œil et épée en bois et une fille en robe de princesse avec couronne et baguette magique, côte à côte au milieu des confettis", pfad: "pirate-et-princesse" },
+    "fasching-loewe-astronaut": { titel: "Enfants déguisés en lion et en astronaute", alt: "Un enfant déguisé en lion avec crinière et queue et un enfant en combinaison d'astronaute, le casque sous le bras, font joyeusement signe au milieu des confettis et des serpentins", pfad: "lion-et-astronaute" },
+    "clown-luftballons": { titel: "Clown avec des ballons", alt: "Un clown joyeux avec haut-de-forme, fleur, grand nœud papillon, costume à pois et chaussures géantes tient un bouquet de cinq ballons, des confettis par terre", pfad: "clown-ballons" },
+    "faschingsmasken": { titel: "Masques de Carnaval", alt: "Quatre loups à décorer : un masque de chat, un masque papillon, un masque à plumes et un masque à étoiles, avec des confettis entre eux", pfad: "masques-carnaval" },
+    "umzugswagen": { titel: "Char du défilé de Carnaval", alt: "Un petit tracteur tire un char décoré de fleurs en papier, dessus un grand soleil souriant et deux enfants déguisés en pirate et en coccinelle qui font coucou, au-dessus des serpentins et des confettis", pfad: "char-de-carnaval" },
+    "faschingsfeier-kita": { titel: "Petit train à la fête de Carnaval", alt: "Trois enfants déguisés en dragon, en sorcière et en chevalier avancent à la queue leu leu, les mains sur les épaules de celui de devant, le chevalier en tête fait coucou, au-dessus une guirlande de fanions, des serpentins et des confettis", pfad: "petit-train-carnaval" },
     "einhorn-regenbogen": {
       "titel": "Licorne avec arc-en-ciel",
       "alt": "Licorne dans une prairie fleurie avec un arc-en-ciel et des nuages souriants",

@@ -208,6 +208,7 @@ export default {
       "pfad": "natale"
     },
     "silvester": { name: "Capodanno", titel: "Disegni di Capodanno da colorare", pfad: "capodanno", intro: "Fuochi d'artificio, portafortuna e un orologio poco prima di mezzanotte: disegni da colorare aspettando l'anno nuovo. Il maialino portafortuna e i quadrifogli vanno bene tutto l'anno, per esempio per un biglietto d'auguri fatto a mano." },
+    "fasching": { name: "Carnevale", titel: "Disegni di Carnevale da colorare", pfad: "carnevale", intro: "Pirata, principessa, leone o astronauta: disegni di Carnevale da colorare con costumi, maschere, un clown e un carro allegorico. I disegni con i costumi vanno bene anche il resto dell'anno, per una festa di compleanno o il baule dei travestimenti." },
     "ostern": {
       "name": "Pasqua",
       "titel": "Disegni di Pasqua da colorare",
@@ -396,6 +397,17 @@ export default {
     "pferdeschlitten": { titel: "Slitta trainata dal cavallo nel bosco innevato", alt: "Un cavallo con i campanellini sui finimenti tira una slitta, dentro due bambini ben imbacuccati sotto una coperta salutano, tutto intorno abeti innevati", pfad: "slitta-cavallo" },
     "schneepflug": { titel: "Spazzaneve che pulisce la strada", alt: "Uno spazzaneve con il conducente, una grande lama e un lampeggiante sul tetto spinge via la neve da una strada di paese, dietro case e abeti innevati", pfad: "spazzaneve" },
     "iglu": { titel: "Bambini che costruiscono un igloo", alt: "Due bambini vestiti da inverno costruiscono un igloo con blocchi di neve, uno mette un blocco in cima, l'altro è inginocchiato vicino all'entrata, davanti una pala piantata nella neve", pfad: "costruire-igloo" },
+    "einhorn-schlittschuh": { titel: "Unicorno sui pattini", alt: "Un unicorno allegro con la sciarpa scivola sui pattini su un laghetto ghiacciato, dietro abeti innevati e un arcobaleno", pfad: "unicorno-pattini" },
+    "pferd-moehre": { titel: "Bambina che dà da mangiare a un cavallo", alt: "Una bambina porge una carota a un cavallo che allunga la testa oltre lo steccato di legno per mangiarla, accanto un secchio di carote, fiori nell'erba e un albero", pfad: "cavallo-carota" },
+    "traktor-frontlader": { titel: "Trattore con caricatore frontale", alt: "Un trattore solleva con la forca del caricatore frontale una rotoballa di fieno e la mette su una pila, dietro un fienile e un campo", pfad: "trattore-caricatore" },
+    "brotdose": { titel: "Portamerenda con le faccine", alt: "Un portamerenda aperto con scomparti: un panino sorridente, due mezze mele sorridenti, bastoncini di carota, uva e una fetta di cetriolo sorridente, accanto una borraccia", pfad: "portamerenda-faccine" },
+    "schneeballschlacht": { titel: "Battaglia di palle di neve", alt: "Due bambini che ridono, con berretto e sciarpa, fanno una battaglia di palle di neve: uno sta per lanciare una palla, l'altro è accovacciato dietro un muretto di neve, davanti una pila di palle di neve e dietro abeti innevati", pfad: "battaglia-palle-di-neve" },
+    "fasching-pirat-prinzessin": { titel: "Bambini vestiti da pirata e principessa", alt: "Un bambino vestito da pirata con cappello, benda sull'occhio e spada di legno e una bambina con abito da principessa, corona e bacchetta magica, uno accanto all'altra tra i coriandoli", pfad: "pirata-e-principessa" },
+    "fasching-loewe-astronaut": { titel: "Bambini vestiti da leone e astronauta", alt: "Un bambino vestito da leone con criniera e coda e uno in tuta da astronauta con il casco sotto il braccio salutano allegri tra coriandoli e stelle filanti", pfad: "leone-e-astronauta" },
+    "clown-luftballons": { titel: "Clown con i palloncini", alt: "Un clown allegro con cilindro, fiore, grande papillon, vestito a pois e scarpe enormi tiene un mazzo di cinque palloncini, coriandoli a terra", pfad: "clown-palloncini" },
+    "faschingsmasken": { titel: "Maschere di Carnevale", alt: "Quattro mascherine da decorare: una da gatto, una a farfalla, una con le piume e una con le stelle, con coriandoli in mezzo", pfad: "maschere-carnevale" },
+    "umzugswagen": { titel: "Carro allegorico di Carnevale", alt: "Un piccolo trattore traina un carro decorato con fiori di carta, sopra un grande sole sorridente e due bambini vestiti da pirata e da coccinella che salutano, sopra stelle filanti e coriandoli", pfad: "carro-allegorico" },
+    "faschingsfeier-kita": { titel: "Trenino alla festa di Carnevale", alt: "Tre bambini vestiti da drago, strega e cavaliere camminano in fila a trenino con le mani sulle spalle di chi sta davanti, il cavaliere in testa saluta, sopra bandierine, stelle filanti e coriandoli", pfad: "trenino-carnevale" },
     "einhorn-regenbogen": {
       "titel": "Unicorno con l'arcobaleno",
       "alt": "Unicorno su un prato fiorito con arcobaleno e nuvole sorridenti",
