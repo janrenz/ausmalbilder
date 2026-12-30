@@ -30,11 +30,11 @@ for runde in 1 2 3; do
   protokoll+=$'\n'"Runde $runde:"$'\n'"$maengel"$'\n'
   if [ $runde -lt 3 ]; then
     { echo "Eine unabhängige Prüfung hat diese neuen Ausmalbilder beanstandet:"; echo; echo "$maengel"; echo
-      echo 'Für jedes davon: `automatik/verwerfen.sh <slug>`, den englischen `prompt` in `katalog.mjs` so ergänzen, dass der Mangel nicht wieder entsteht, dann einmal `./gen.sh` und `automatik/pruefbogen.sh <slug> …` aufrufen und die Detailansichten in `.pruef/detail/` ansehen. Passt danach `titel` oder `alt` nicht mehr, auch in allen zehn `i18n/<code>.mjs` anpassen. Ändere sonst nichts. Befehle ohne Pipes, Umleitungen oder `&&` aufrufen.'
+      echo 'Für jedes davon: `automatik/verwerfen.sh <slug>`, den englischen `prompt` in `katalog.mjs` so ergänzen, dass der Mangel nicht wieder entsteht, dann einmal `./gen.sh` und `automatik/pruefbogen.sh <slug> …` aufrufen und die Detailansichten in `.pruef/detail/` ansehen. Passt danach `titel` oder `alt` nicht mehr, auch in allen Übersetzungen `i18n/<code>.mjs` anpassen. Ändere sonst nichts. Befehle ohne Pipes, Umleitungen oder `&&` aufrufen.'
     } | "$hier/claude-lauf.sh" korrektur > /dev/null
   else
     { echo "Diese neuen Ausmalbilder haben die Prüfung auch im dritten Versuch nicht bestanden: ${offen[*]}"; echo
-      echo 'Nimm genau diese Einträge aus `katalog.mjs` und aus allen zehn `i18n/<code>.mjs` heraus und verwirf die Bilder mit `automatik/verwerfen.sh <slug>`. Ändere sonst nichts. Danach muss `node i18n/pruefe.mjs <code>` für alle zehn Sprachen „ok“ melden.'
+      echo 'Nimm genau diese Einträge aus `katalog.mjs` und aus allen Übersetzungen `i18n/<code>.mjs` heraus und verwirf die Bilder mit `automatik/verwerfen.sh <slug>`. Ändere sonst nichts. Danach muss `node i18n/pruefe.mjs <code>` für alle Übersetzungen „ok“ melden.'
     } | "$hier/claude-lauf.sh" korrektur > /dev/null
   fi
 done
