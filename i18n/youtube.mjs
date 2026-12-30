@@ -146,6 +146,34 @@ export default {
 <h2>Kontakt</h2>
 <p>Spørsmål og tilbakemeldinger: <a href="mailto:kontakt@janrenz.de">kontakt@janrenz.de</a>.</p>` },
   },
+  fi: {
+    ds: `<h2>YouTube-kanava ja YouTube API Services</h2>
+<p>Julkaisen Malkiste-kanavan (@malkiste_eu) videot ja luen kanavan tilastoja (katselukerrat, katseluaika, tilaajat) YouTube API Services -palvelun kautta. Tämä koskee vain oman kanavani koostettuja tietoja. Tämän sivuston kävijöiden henkilötietoja ei tällöin käsitellä, eikä sivustolle ole upotettu YouTube-videoita. YouTuben suorittamaan tietojenkäsittelyyn sovelletaan ${L(T, "YouTuben käyttöehtoja")} ja ${L(G, "Googlen tietosuojakäytäntöä")}. Voit milloin tahansa peruuttaa sovellukselle myönnetyt käyttöoikeudet ${L(R, "Googlen suojausasetuksissa")}.</p>`,
+    nb: { pfad: "kayttoehdot", nav: "Käyttöehdot", titel: "Käyttöehdot", beschreibung: "Malkiste-sivuston käyttöehdot: värityskuvat ovat tekijänoikeuksista vapaita (CC0); sivuston ja YouTube-kanavan käyttö.",
+      html: `<h1>Käyttöehdot</h1>
+<h2>Värityskuvat</h2>
+<p>Värityskuvat ovat tekijänoikeuksista vapaita (CC0 1.0). Saat vapaasti käyttää, tulostaa, muokata ja jakaa niitä, myös kaupallisesti ja lähdettä mainitsematta.</p>
+<h2>Sivuston käyttö</h2>
+<p>Sivusto on maksuton ja mainokseton. Pyrin pitämään sen tiedot oikeina ja sivuston saatavilla, mutta en anna siitä takuuta. Voin muuttaa sisältöä tai poistaa sitä milloin tahansa.</p>
+<h2>Videot YouTubessa</h2>
+<p>Malkiste-kanavan videoihin sovelletaan ${L(T, "YouTuben käyttöehtoja")}. Käytän YouTube API Services -palvelua videoiden julkaisemiseen ja kanavan tilastojen lukemiseen; lisätietoja on tietosuojaselosteessa ja ${L(G, "Googlen tietosuojakäytännössä")}.</p>
+<h2>Yhteystiedot</h2>
+<p>Kysymykset ja huomautukset: <a href="mailto:kontakt@janrenz.de">kontakt@janrenz.de</a>.</p>` },
+  },
+  cs: {
+    ds: `<h2>Kanál YouTube a služby YouTube API</h2>
+<p>Videa kanálu Malkiste (@malkiste_eu) nahrávám prostřednictvím služeb YouTube API a jejich pomocí také načítám statistiky kanálu (zhlédnutí, doba sledování, odběratelé). Týká se to pouze souhrnných údajů mého vlastního kanálu. Osobní údaje návštěvníků této stránky se přitom nezpracovávají a tato stránka nevkládá žádná videa z YouTube. Zpracování údajů službou YouTube se řídí ${L(T, "smluvními podmínkami služby YouTube")} a ${L(G, "zásadami ochrany soukromí společnosti Google")}. Přístup udělený aplikaci můžete kdykoli odvolat v ${L(R, "nastavení zabezpečení Google")}.</p>`,
+    nb: { pfad: "podminky-pouziti", nav: "Podmínky použití", titel: "Podmínky použití", beschreibung: "Podmínky použití Malkiste: omalovánky jsou volná díla (CC0); používání stránky a kanálu YouTube.",
+      html: `<h1>Podmínky použití</h1>
+<h2>Omalovánky</h2>
+<p>Omalovánky jsou volná díla (CC0 1.0). Můžete je volně používat, tisknout, upravovat a šířit, a to i komerčně a bez uvedení zdroje.</p>
+<h2>Používání stránky</h2>
+<p>Stránka je bezplatná a bez reklam. Snažím se o správnost a dostupnost, neposkytuji však na ně žádnou záruku. Obsah mohu kdykoli změnit nebo odstranit.</p>
+<h2>Videa na YouTube</h2>
+<p>Pro videa na kanálu Malkiste platí ${L(T, "smluvní podmínky služby YouTube")}. Ke zveřejňování videí a vyhodnocování statistik kanálu používám služby YouTube API; podrobnosti najdete v informacích o ochraně osobních údajů a v ${L(G, "zásadách ochrany soukromí společnosti Google")}.</p>
+<h2>Kontakt</h2>
+<p>Dotazy a připomínky: <a href="mailto:kontakt@janrenz.de">kontakt@janrenz.de</a>.</p>` },
+  },
   pl: {
     ds: `<h2>Kanał YouTube i usługi API YouTube</h2>
 <p>Publikuję filmy na kanale Malkiste (@malkiste_eu) i odczytuję statystyki kanału (wyświetlenia, czas oglądania, subskrybenci) za pomocą usług API YouTube. Dotyczy to wyłącznie zbiorczych danych mojego własnego kanału. Dane osobowe odwiedzających tę stronę nie są przetwarzane, a strona nie osadza filmów z YouTube. Przetwarzanie danych przez YouTube podlega ${L(T, "Warunkom korzystania z usługi YouTube")} oraz ${L(G, "Polityce prywatności Google")}. Dostęp udzielony aplikacji możesz w każdej chwili cofnąć w ${L(R, "ustawieniach zabezpieczeń Google")}.</p>`,
