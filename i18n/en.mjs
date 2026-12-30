@@ -208,6 +208,7 @@ export default {
       "pfad": "christmas"
     },
     "silvester": { name: "New Year's Eve", titel: "New Year's Eve Colouring Pages", pfad: "new-years-eve", intro: "Fireworks, lucky charms and a clock just before midnight: colouring pages to help pass the time until the New Year begins. The lucky pig and the four-leaf clovers work all year round too, for example on a homemade greetings card." },
+    "fasching": { name: "Carnival", titel: "Carnival Colouring Pages", pfad: "carnival", intro: "Pirate, princess, lion or astronaut: carnival colouring pages with costumes, masks, a clown and a parade float. The costume pictures work all year round too, for a birthday party or the dressing-up box." },
     "ostern": {
       "name": "Easter",
       "titel": "Easter Colouring Pages",
@@ -396,6 +397,17 @@ export default {
     "pferdeschlitten": { titel: "Horse-drawn sleigh in the winter forest", alt: "A horse with little bells on its harness pulls a sleigh, inside two children wrapped up warm under a blanket are waving, surrounded by snowy fir trees", pfad: "horse-drawn-sleigh" },
     "schneepflug": { titel: "Snowplough clearing the road", alt: "A snowplough with a driver, a big plough blade and a flashing light on the roof pushes snow off a village street, with snowy houses and fir trees behind", pfad: "snowplough" },
     "iglu": { titel: "Children building an igloo", alt: "Two children in winter clothes build an igloo out of snow blocks, one is placing a block on top, the other kneels by the entrance, a spade sticks out of the snow in front", pfad: "building-an-igloo" },
+    "einhorn-schlittschuh": { titel: "Unicorn ice skating", alt: "A happy unicorn in a scarf glides on ice skates across a frozen pond, with snowy fir trees and a rainbow behind it", pfad: "unicorn-ice-skating" },
+    "pferd-moehre": { titel: "Child feeding a horse", alt: "A girl holds out a carrot to a horse, which leans its head over the wooden fence to nibble it, with a bucket of carrots, flowers in the grass and a tree", pfad: "feeding-a-horse" },
+    "traktor-frontlader": { titel: "Tractor with a front loader", alt: "A tractor lifts a round hay bale onto a stack with its front loader fork, with a barn and a field behind", pfad: "tractor-front-loader" },
+    "brotdose": { titel: "Lunch box with faces", alt: "An open lunch box with compartments: a smiling sandwich, two smiling apple halves, carrot sticks, grapes and a smiling cucumber slice, with a drinks bottle beside it", pfad: "lunch-box-faces" },
+    "schneeballschlacht": { titel: "Snowball fight", alt: "Two laughing children in hats and scarves having a snowball fight: one is about to throw a snowball, the other crouches behind a snow wall, with a pile of snowballs in front and snowy fir trees behind", pfad: "snowball-fight" },
+    "fasching-pirat-prinzessin": { titel: "Children dressed as a pirate and a princess", alt: "A boy in a pirate costume with a hat, eye patch and wooden sword and a girl in a princess dress with a crown and a magic wand stand side by side among confetti", pfad: "pirate-and-princess" },
+    "fasching-loewe-astronaut": { titel: "Children dressed as a lion and an astronaut", alt: "A child in a lion costume with a mane and tail and a child in an astronaut suit with a helmet under one arm wave happily among confetti and streamers", pfad: "lion-and-astronaut" },
+    "clown-luftballons": { titel: "Clown with balloons", alt: "A cheerful clown with a top hat, a flower, a big bow tie, a polka-dot suit and huge shoes holds a bunch of five balloons, with confetti on the ground", pfad: "clown-with-balloons" },
+    "faschingsmasken": { titel: "Carnival masks", alt: "Four eye masks to decorate: a cat mask, a butterfly mask, a mask with feathers and a star mask, with confetti in between", pfad: "carnival-masks" },
+    "umzugswagen": { titel: "Carnival parade float", alt: "A small tractor pulls a parade float decorated with paper flowers, carrying a big smiling sun and two waving children dressed as a pirate and a ladybird, with streamers and confetti above", pfad: "parade-float" },
+    "faschingsfeier-kita": { titel: "Conga line at the carnival party", alt: "Three children dressed as a dragon, a witch and a knight walk in a conga line with their hands on the shoulders of the child in front, the knight at the front waves, with bunting, streamers and confetti above", pfad: "conga-line" },
     "einhorn-regenbogen": {
       "titel": "Unicorn with a Rainbow",
       "alt": "Unicorn in a flower meadow with a rainbow and smiling clouds",
