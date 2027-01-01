@@ -528,5 +528,10 @@ export default {
     "faschingsmasken": { titel: "Naamiaisnaamarit", alt: "Neljä koristeltavaa silmänaamaria: kissanaamari, perhosnaamari, höyhenillä koristeltu naamari ja tähtinaamari, välissä konfetteja", pfad: "naamiaisnaamarit" },
     "umzugswagen": { titel: "Karnevaalikulkueen vaunu", alt: "Pieni traktori vetää paperikukilla koristeltua vaunua, jonka kyydissä on suuri hymyilevä aurinko ja kaksi vilkuttavaa lasta merirosvona ja leppäkerttuna, yläpuolella serpentiinejä ja konfetteja", pfad: "karnevaalivaunu" },
     "faschingsfeier-kita": { titel: "Letkajenkka naamiaisissa", alt: "Kolme lasta lohikäärmeeksi, noidaksi ja ritariksi pukeutuneena kulkee letkassa kädet edellä kulkevan olkapäillä, ensimmäisenä kulkeva ritari vilkuttaa, yläpuolella viirinauha, serpentiinejä ja konfetteja", pfad: "letkajenkka" },
+    "einhorn-baby-bruecke": { titel: "Yksisarvisvauva sateenkaarisillalla", alt: "Pieni yksisarvisvauva tepastelee sateenkaaren yli, joka kaartuu siltana puron yllä, rannoilla kasvaa kukkia ja taivaalla on pilviä ja tähtiä", pfad: "yksisarvisvauva-sateenkaarisilta" },
+    "pferd-strand": { titel: "Ratsastusretki rannalla", alt: "Tyttö ratsastuskypärä päässään ratsastaa hevosella rantaa pitkin matalissa aalloissa, taustalla hiekkadyynejä, lokkeja ja aurinko", pfad: "ratsastus-rannalla" },
+    "traktor-apfelernte": { titel: "Traktori omenasadon korjuussa", alt: "Pieni traktori kuljettajineen vetää omenalaatikoilla lastattua peräkärryä omenatarhan läpi, puissa on omenoita ja lapsi poimii omenoita koriin", pfad: "traktori-omenasato" },
+    "fasching-einhorn-kostuem": { titel: "Lapsi yksisarvisasussa", alt: "Iloinen tyttö yksisarvisasussa, jossa on huppu, sarvi ja harja, heittää konfetteja ilmaan, ympärillä serpentiinejä", pfad: "yksisarvisasu" },
+    "obstsalat": { titel: "Hymyilevä hedelmäsalaatti", alt: "Kulhollinen hedelmäsalaattia, jossa on mansikoita, viinirypäleitä ja appelsiinilohkoja, osalla hymyilevät kasvot, kulhossa on lusikka ja edessä omena, banaani ja appelsiini, joilla on kasvot", pfad: "hedelmasalaatti" },
   },
 };

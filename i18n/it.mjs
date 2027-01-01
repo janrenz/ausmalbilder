@@ -408,6 +408,11 @@ export default {
     "faschingsmasken": { titel: "Maschere di Carnevale", alt: "Quattro mascherine da decorare: una da gatto, una a farfalla, una con le piume e una con le stelle, con coriandoli in mezzo", pfad: "maschere-carnevale" },
     "umzugswagen": { titel: "Carro allegorico di Carnevale", alt: "Un piccolo trattore traina un carro decorato con fiori di carta, sopra un grande sole sorridente e due bambini vestiti da pirata e da coccinella che salutano, sopra stelle filanti e coriandoli", pfad: "carro-allegorico" },
     "faschingsfeier-kita": { titel: "Trenino alla festa di Carnevale", alt: "Tre bambini vestiti da drago, strega e cavaliere camminano in fila a trenino con le mani sulle spalle di chi sta davanti, il cavaliere in testa saluta, sopra bandierine, stelle filanti e coriandoli", pfad: "trenino-carnevale" },
+    "einhorn-baby-bruecke": { titel: "Unicorno baby sul ponte arcobaleno", alt: "Un piccolo unicorno baby attraversa un arcobaleno che fa da ponte sopra un ruscello, sulle rive fiori, in cielo nuvole e stelle", pfad: "unicorno-baby-ponte-arcobaleno" },
+    "pferd-strand": { titel: "Passeggiata a cavallo sulla spiaggia", alt: "Una bambina con il cap da equitazione cavalca lungo la spiaggia tra le onde basse, dietro dune, gabbiani e il sole", pfad: "cavallo-spiaggia" },
+    "traktor-apfelernte": { titel: "Trattore alla raccolta delle mele", alt: "Un piccolo trattore con il contadino traina un rimorchio pieno di cassette di mele in un frutteto, sugli alberi pendono le mele e un bambino le raccoglie in un cestino", pfad: "trattore-raccolta-mele" },
+    "fasching-einhorn-kostuem": { titel: "Bambina vestita da unicorno", alt: "Una bambina allegra con un costume da unicorno con cappuccio, corno e criniera lancia coriandoli in aria, tutto intorno stelle filanti", pfad: "costume-unicorno" },
+    "obstsalat": { titel: "Macedonia con le faccine", alt: "Una ciotola di macedonia con fragole, uva e spicchi d'arancia, alcuni con faccine sorridenti, dentro un cucchiaio, davanti una mela, una banana e un'arancia con le faccine", pfad: "macedonia-faccine" },
     "einhorn-regenbogen": {
       "titel": "Unicorno con l'arcobaleno",
       "alt": "Unicorno su un prato fiorito con arcobaleno e nuvole sorridenti",
