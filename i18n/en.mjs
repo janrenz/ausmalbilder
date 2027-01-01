@@ -408,6 +408,11 @@ export default {
     "faschingsmasken": { titel: "Carnival masks", alt: "Four eye masks to decorate: a cat mask, a butterfly mask, a mask with feathers and a star mask, with confetti in between", pfad: "carnival-masks" },
     "umzugswagen": { titel: "Carnival parade float", alt: "A small tractor pulls a parade float decorated with paper flowers, carrying a big smiling sun and two waving children dressed as a pirate and a ladybird, with streamers and confetti above", pfad: "parade-float" },
     "faschingsfeier-kita": { titel: "Conga line at the carnival party", alt: "Three children dressed as a dragon, a witch and a knight walk in a conga line with their hands on the shoulders of the child in front, the knight at the front waves, with bunting, streamers and confetti above", pfad: "conga-line" },
+    "einhorn-baby-bruecke": { titel: "Baby unicorn on the rainbow bridge", alt: "A little baby unicorn trots across a rainbow that forms a bridge over a stream, with flowers on the banks and clouds and stars in the sky", pfad: "baby-unicorn-rainbow-bridge" },
+    "pferd-strand": { titel: "Riding on the beach", alt: "A girl in a riding hat rides a horse along the beach through shallow waves, with dunes, seagulls and the sun behind", pfad: "riding-on-the-beach" },
+    "traktor-apfelernte": { titel: "Tractor at the apple harvest", alt: "A small tractor with a driver pulls a trailer full of apple crates through an orchard, apples hang on the trees and a child picks apples into a basket", pfad: "tractor-apple-harvest" },
+    "fasching-einhorn-kostuem": { titel: "Child in a unicorn costume", alt: "A happy girl in a unicorn costume with a hood, horn and mane throws confetti into the air, with streamers all around", pfad: "unicorn-costume" },
+    "obstsalat": { titel: "Fruit salad with faces", alt: "A bowl of fruit salad with strawberries, grapes and orange pieces, some with smiling faces and a spoon in it, with an apple, a banana and an orange with faces in front", pfad: "fruit-salad-faces" },
     "einhorn-regenbogen": {
       "titel": "Unicorn with a Rainbow",
       "alt": "Unicorn in a flower meadow with a rainbow and smiling clouds",

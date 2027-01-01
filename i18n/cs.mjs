@@ -530,5 +530,10 @@ export default {
     "faschingsmasken": { titel: "Karnevalové masky", alt: "Čtyři škrabošky k dozdobení: kočičí maska, motýlí maska, maska s peříčky a hvězdná maska, mezi nimi konfety", pfad: "karnevalove-masky" },
     "umzugswagen": { titel: "Alegorický vůz v karnevalovém průvodu", alt: "Malý traktor táhne vůz ozdobený papírovými květinami, na něm velké usměvavé slunce a dvě mávající děti v kostýmu piráta a berušky, nad nimi serpentiny a konfety", pfad: "alegoricky-vuz" },
     "faschingsfeier-kita": { titel: "Mašinka na dětském karnevalu", alt: "Tři děti v kostýmu draka, čarodějnice a rytíře jdou za sebou jako mašinka s rukama na ramenou toho před sebou, rytíř vpředu mává, nad nimi girlanda z praporků, serpentiny a konfety", pfad: "masinka-na-karnevalu" },
+    "einhorn-baby-bruecke": { titel: "Malý jednorožec na duhovém mostě", alt: "Malé jednorožčí mládě cupitá po duze, která tvoří most přes potůček, na březích rostou květiny, na obloze jsou mraky a hvězdy", pfad: "maly-jednorozec-duhovy-most" },
+    "pferd-strand": { titel: "Projížďka na koni po pláži", alt: "Holčička s jezdeckou přilbou jede na koni podél pláže mělkými vlnami, za ní duny, rackové a slunce", pfad: "projizdka-po-plazi" },
+    "traktor-apfelernte": { titel: "Traktor při sklizni jablek", alt: "Malý traktor s řidičem táhne sadem vlek plný beden s jablky, na stromech visí jablka a dítě je sbírá do košíku", pfad: "traktor-sklizen-jablek" },
+    "fasching-einhorn-kostuem": { titel: "Holčička v kostýmu jednorožce", alt: "Veselá holčička v kostýmu jednorožce s kapucí, rohem a hřívou vyhazuje konfety do vzduchu, kolem jsou serpentiny", pfad: "kostym-jednorozce" },
+    "obstsalat": { titel: "Ovocný salát s obličeji", alt: "Miska ovocného salátu s jahodami, hrozny a dílky pomeranče, některé mají usměvavé obličeje, v misce je lžíce a před ní jablko, banán a pomeranč s obličeji", pfad: "ovocny-salat" },
   },
 };
